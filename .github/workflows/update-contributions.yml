@@ -45,7 +45,8 @@ jobs:
           TITLE: ${{ vars.TITLE || 'Open-Source Contributions' }}
           SORT_BY: ${{ vars.SORT_BY || 'date' }}
           MONTHS_AGO: ${{ vars.MONTHS_AGO || '' }}
-          EXCLUDE_ORGS: ${{ vars.EXCLUDE_ORGS || '' }}
+          # Default skips owners already shown under "team" in README.md, so the card shows OSS PRs.
+          EXCLUDE_ORGS: ${{ vars.EXCLUDE_ORGS || 'Pommit,SYNflooding,indiflex,SEORY0,shannonlee-dev,teamorx' }}
           INCLUDE_ORGS: ${{ vars.INCLUDE_ORGS || '' }}
           OUTPUT_PATH: './contributions.svg'
         run: node src/index.js
