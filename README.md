@@ -22,6 +22,14 @@ small projects from time to time; most big projects are in orgs. I like useful s
   <a href="https://github.com/VectorSophie/envoy-ai-gateway-memory-poc"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=envoy-ai-gateway-memory-poc" alt="Envoy AI Gateway memory PoC" width="200"></a>
   <a href="https://github.com/VectorSophie/upstage-cli"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=upstage-cli" alt="upstage-cli" width="200"></a>
   <a href="https://github.com/VectorSophie/TorchOS"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=TorchOS" alt="TorchOS" width="200"></a>
+  <a href="https://github.com/VectorSophie/y3"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=y3" alt="Y3" width="200"></a>
+  <a href="https://github.com/VectorSophie/atermon"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=atermon" alt="Atermon" width="200"></a>
+  <a href="https://github.com/VectorSophie/korean-agent-bench"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=korean-agent-bench" alt="korean-agent-bench" width="200"></a>
+  <a href="https://github.com/VectorSophie/sinsan"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=sinsan" alt="Sinsan" width="200"></a>
+  <a href="https://github.com/VectorSophie/gachaos"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=gachaos" alt="gachaos" width="200"></a>
+  <a href="https://github.com/VectorSophie/Bad-CA"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=Bad-CA" alt="Bad CA!!" width="200"></a>
+  <a href="https://github.com/VectorSophie/y3s"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=y3s" alt="y3s" width="200"></a>
+  <a href="https://github.com/VectorSophie/creative-engineering-skills"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=creative-engineering-skills" alt="creative-engineering-skills" width="200"></a>
 </div>
 
 **team**
@@ -31,6 +39,8 @@ small projects from time to time; most big projects are in orgs. I like useful s
   <a href="https://github.com/SYNflooding/FullStack"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=SYNflooding&repo=FullStack&v=1" alt="SYN_flooding" width="200"></a>
   <a href="https://github.com/VectorSophie/indicamp"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=indicamp" alt="Indicamp" width="200"></a>
   <a href="https://github.com/Pommit/pommit"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=Pommit&repo=pommit" alt="Pommit" width="200"></a>
+  <a href="https://github.com/SEORY0/dLLM_Agent"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=SEORY0&repo=dLLM_Agent" alt="dLLM_Agent" width="200"></a>
+  <a href="https://github.com/shannonlee-dev/hybrid-document-search"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=shannonlee-dev&repo=hybrid-document-search" alt="hybrid-document-search" width="200"></a>
 </div>
 
 **OSS**
@@ -92,6 +102,8 @@ small projects from time to time; most big projects are in orgs. I like useful s
 ## OSS
 
 I care about open source because it turns private learning into public infrastructure. I mostly gravitate toward developer tools, AI infrastructure, and software people can actually run and inspect.
+
+<img src="contributions.svg" alt="Open-source contributions" width="480">
 
 ## contact
 
