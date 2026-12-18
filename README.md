@@ -11,7 +11,7 @@ I do about almost everything that interests me. Im not kidding.
 
 [GitHub page](https://vector-sophie-github-io.vercel.app/)
 
-small projects from time to time; most big projects are in orgs. I like useful software, silly ideas that somehow work, and small projects that teach lessons.
+personal projects big and small, plus team projects in orgs. I like useful software, silly ideas that somehow work, and small projects that teach lessons.
 
 ## projects
 
@@ -88,6 +88,8 @@ small projects from time to time; most big projects are in orgs. I like useful s
 
 - **web apps & services** - applications, apis, bots, and community tools.
 - **games & simulations** - playable systems and interactive experiments.
+- **game ai** - self-play search engines for board games.
+- **programming languages** - designing languages and their runtimes, like one written in korean sentences.
 - **terminal graphics** - rendering games, video, and 3d scenes in a terminal.
 
 ## what i work with
