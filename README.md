@@ -1,8 +1,8 @@
 # hi! my name is Jack and I'm a developer/writer.
 
-![Top Langs](https://github-stats-iota-gray.vercel.app/api/top-langs/?username=VectorSophie&exclude_repo=github-stats,arspaint,ideal.net,JoonPy&layout=compact&theme=tokyonight&langs_count=10&locale=en&hide=html&weight_by_commits=true&card_width=415&card_height=215&v=9) ![GitHub Stats](https://github-stats-iota-gray.vercel.app/api?username=VectorSophie&show_icons=true&layout=compact&theme=tokyonight&card_width=415&card_height=215&v=9)
+![Top Langs](https://github-stats-iota-gray.vercel.app/api/top-langs/?username=VectorSophie&exclude_repo=github-stats,arspaint,ideal.net,JoonPy&layout=compact&theme=tokyonight&langs_count=10&locale=en&hide=html&weight_by_commits=true&card_width=400&card_height=215&v=9) ![GitHub Stats](https://github-stats-iota-gray.vercel.app/api?username=VectorSophie&show_icons=true&layout=compact&theme=tokyonight&card_width=400&card_height=215&v=9)
 
-![Recently Pushed](https://github-stats-iota-gray.vercel.app/api/repo-langs/?username=VectorSophie&sort=pushed&hide_archived=true&min_size=50KB&exclude_repo=github-stats,arspaint,ideal.net&repos_count=6&theme=tokyonight&hide=html&card_width=834&card_height=450&v=9)
+![Recently Pushed](https://github-stats-iota-gray.vercel.app/api/repo-langs/?username=VectorSophie&sort=pushed&hide_archived=true&min_size=50KB&exclude_repo=github-stats,arspaint,ideal.net&repos_count=6&theme=tokyonight&hide=html&card_width=804&card_height=450&v=9)
 
 > _**End-to-end, open & open. Until every end-to-end flow is open to public.**_
 
@@ -16,31 +16,33 @@ personal projects big and small, plus team projects in orgs. I like useful softw
 
 **personal**
 
-[![anatomiae](https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=anatomiae&card_width=415&card_height=140&description_lines_count=2&v=9)](https://github.com/VectorSophie/anatomiae) [![Envoy AI Gateway memory PoC](https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=envoy-ai-gateway-memory-poc&card_width=415&card_height=140&description_lines_count=2&v=9)](https://github.com/VectorSophie/envoy-ai-gateway-memory-poc)
-
-[![upstage-cli](https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=upstage-cli&card_width=415&card_height=140&description_lines_count=2&v=9)](https://github.com/VectorSophie/upstage-cli) [![TorchOS](https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=TorchOS&card_width=415&card_height=140&description_lines_count=2&v=9)](https://github.com/VectorSophie/TorchOS)
-
-[![Y3](https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=y3&card_width=415&card_height=140&description_lines_count=2&v=9)](https://github.com/VectorSophie/y3) [![Atermon](https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=atermon&card_width=415&card_height=140&description_lines_count=2&v=9)](https://github.com/VectorSophie/atermon)
-
-[![korean-agent-bench](https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=korean-agent-bench&card_width=415&card_height=140&description_lines_count=2&v=9)](https://github.com/VectorSophie/korean-agent-bench) [![Sinsan](https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=sinsan&card_width=415&card_height=140&description_lines_count=2&v=9)](https://github.com/VectorSophie/sinsan)
-
-[![gachaos](https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=gachaos&card_width=415&card_height=140&description_lines_count=2&v=9)](https://github.com/VectorSophie/gachaos) [![Bad CA!!](https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=Bad-CA&card_width=415&card_height=140&description_lines_count=2&v=9)](https://github.com/VectorSophie/Bad-CA)
-
-[![y3s](https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=y3s&card_width=415&card_height=140&description_lines_count=2&v=9)](https://github.com/VectorSophie/y3s) [![creative-engineering-skills](https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=creative-engineering-skills&card_width=415&card_height=140&description_lines_count=2&v=9)](https://github.com/VectorSophie/creative-engineering-skills)
+<a href="https://github.com/VectorSophie/anatomiae"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=anatomiae&card_width=400&card_height=140&description_lines_count=2&v=9" alt="anatomiae" width="200"></a>
+<a href="https://github.com/VectorSophie/envoy-ai-gateway-memory-poc"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=envoy-ai-gateway-memory-poc&card_width=400&card_height=140&description_lines_count=2&v=9" alt="Envoy AI Gateway memory PoC" width="200"></a>
+<a href="https://github.com/VectorSophie/upstage-cli"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=upstage-cli&card_width=400&card_height=140&description_lines_count=2&v=9" alt="upstage-cli" width="200"></a>
+<a href="https://github.com/VectorSophie/TorchOS"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=TorchOS&card_width=400&card_height=140&description_lines_count=2&v=9" alt="TorchOS" width="200"></a>
+<a href="https://github.com/VectorSophie/y3"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=y3&card_width=400&card_height=140&description_lines_count=2&v=9" alt="Y3" width="200"></a>
+<a href="https://github.com/VectorSophie/atermon"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=atermon&card_width=400&card_height=140&description_lines_count=2&v=9" alt="Atermon" width="200"></a>
+<a href="https://github.com/VectorSophie/korean-agent-bench"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=korean-agent-bench&card_width=400&card_height=140&description_lines_count=2&v=9" alt="korean-agent-bench" width="200"></a>
+<a href="https://github.com/VectorSophie/sinsan"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=sinsan&card_width=400&card_height=140&description_lines_count=2&v=9" alt="Sinsan" width="200"></a>
+<a href="https://github.com/VectorSophie/gachaos"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=gachaos&card_width=400&card_height=140&description_lines_count=2&v=9" alt="gachaos" width="200"></a>
+<a href="https://github.com/VectorSophie/Bad-CA"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=Bad-CA&card_width=400&card_height=140&description_lines_count=2&v=9" alt="Bad CA!!" width="200"></a>
+<a href="https://github.com/VectorSophie/y3s"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=y3s&card_width=400&card_height=140&description_lines_count=2&v=9" alt="y3s" width="200"></a>
+<a href="https://github.com/VectorSophie/creative-engineering-skills"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=creative-engineering-skills&card_width=400&card_height=140&description_lines_count=2&v=9" alt="creative-engineering-skills" width="200"></a>
 
 **team**
 
-[![Finecone](https://github-stats-iota-gray.vercel.app/api/pin/?username=Finecone&repo=frontend&card_width=415&card_height=140&description_lines_count=2&v=9)](https://github.com/Finecone/frontend) [![SYN_flooding](https://github-stats-iota-gray.vercel.app/api/pin/?username=SYNflooding&repo=FullStack&card_width=415&card_height=140&description_lines_count=2&v=9)](https://github.com/SYNflooding/FullStack)
-
-[![Indicamp](https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=indicamp&card_width=415&card_height=140&description_lines_count=2&v=9)](https://github.com/VectorSophie/indicamp) [![Pommit](https://github-stats-iota-gray.vercel.app/api/pin/?username=Pommit&repo=pommit&card_width=415&card_height=140&description_lines_count=2&v=9)](https://github.com/Pommit/pommit)
-
-[![hybrid-document-search](https://github-stats-iota-gray.vercel.app/api/pin/?username=shannonlee-dev&repo=hybrid-document-search&card_width=415&card_height=140&description_lines_count=2&v=9)](https://github.com/shannonlee-dev/hybrid-document-search)
+<a href="https://github.com/Finecone/frontend"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=Finecone&repo=frontend&card_width=400&card_height=140&description_lines_count=2&v=9" alt="Finecone" width="200"></a>
+<a href="https://github.com/SYNflooding/FullStack"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=SYNflooding&repo=FullStack&card_width=400&card_height=140&description_lines_count=2&v=9" alt="SYN_flooding" width="200"></a>
+<a href="https://github.com/VectorSophie/indicamp"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=indicamp&card_width=400&card_height=140&description_lines_count=2&v=9" alt="Indicamp" width="200"></a>
+<a href="https://github.com/Pommit/pommit"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=Pommit&repo=pommit&card_width=400&card_height=140&description_lines_count=2&v=9" alt="Pommit" width="200"></a>
+<a href="https://github.com/shannonlee-dev/hybrid-document-search"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=shannonlee-dev&repo=hybrid-document-search&card_width=400&card_height=140&description_lines_count=2&v=9" alt="hybrid-document-search" width="200"></a>
 
 **OSS**
 
-[![Libertix](https://github-stats-iota-gray.vercel.app/api/pin/?username=ekimiateam&repo=libertix&card_width=415&card_height=140&description_lines_count=2&v=9)](https://github.com/ekimiateam/libertix) [![OpenFrontIO](https://github-stats-iota-gray.vercel.app/api/pin/?username=openfrontio&repo=OpenFrontIO&card_width=415&card_height=140&description_lines_count=2&v=9)](https://github.com/openfrontio/OpenFrontIO)
-
-[![LCB-ID-TLs](https://github-stats-iota-gray.vercel.app/api/pin/?username=NotherWael&repo=LCB-ID-TLs&card_width=415&card_height=140&description_lines_count=2&v=9)](https://github.com/NotherWael/LCB-ID-TLs) [![Linux universal driver](https://github-stats-iota-gray.vercel.app/api/pin/?username=ekimiateam&repo=linux-universal-driver&card_width=415&card_height=140&description_lines_count=2&v=9)](https://github.com/ekimiateam/linux-universal-driver)
+<a href="https://github.com/ekimiateam/libertix"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=ekimiateam&repo=libertix&card_width=400&card_height=140&description_lines_count=2&v=9" alt="Libertix" width="200"></a>
+<a href="https://github.com/openfrontio/OpenFrontIO"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=openfrontio&repo=OpenFrontIO&card_width=400&card_height=140&description_lines_count=2&v=9" alt="OpenFrontIO" width="200"></a>
+<a href="https://github.com/NotherWael/LCB-ID-TLs"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=NotherWael&repo=LCB-ID-TLs&card_width=400&card_height=140&description_lines_count=2&v=9" alt="LCB-ID-TLs" width="200"></a>
+<a href="https://github.com/ekimiateam/linux-universal-driver"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=ekimiateam&repo=linux-universal-driver&card_width=400&card_height=140&description_lines_count=2&v=9" alt="Linux universal driver" width="200"></a>
 
 ## what i work on
 
