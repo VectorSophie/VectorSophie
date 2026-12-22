@@ -1,8 +1,8 @@
 # hi! my name is Jack and I'm a developer/writer.
 
-![Top Langs](https://github-stats-iota-gray.vercel.app/api/top-langs/?username=VectorSophie&exclude_repo=github-stats,arspaint,ideal.net,JoonPy&layout=compact&theme=tokyonight&langs_count=10&locale=en&hide=html&weight_by_commits=true&card_width=400&card_height=215&v=9) ![GitHub Stats](https://github-stats-iota-gray.vercel.app/api?username=VectorSophie&show_icons=true&layout=compact&theme=tokyonight&card_width=400&card_height=215&v=9)
+![Top Langs](https://github-stats-iota-gray.vercel.app/api/top-langs/?username=VectorSophie&exclude_repo=github-stats,arspaint,ideal.net,JoonPy&layout=compact&theme=tokyonight&langs_count=10&locale=en&hide=html&weight_by_commits=true&card_width=400&card_height=215&v=10) ![GitHub Stats](https://github-stats-iota-gray.vercel.app/api?username=VectorSophie&show_icons=true&layout=compact&theme=tokyonight&card_width=400&card_height=215&v=9)
 
-![Recently Pushed](https://github-stats-iota-gray.vercel.app/api/repo-langs/?username=VectorSophie&sort=pushed&hide_archived=true&min_size=50KB&exclude_repo=github-stats,arspaint,ideal.net&repos_count=6&theme=tokyonight&hide=html&card_width=804&card_height=450&v=9)
+![Recently Pushed](https://github-stats-iota-gray.vercel.app/api/repo-langs/?username=VectorSophie&sort=pushed&hide_archived=true&min_size=50KB&exclude_repo=github-stats,arspaint,ideal.net&repos_count=6&theme=tokyonight&hide=html&card_width=804&card_height=450&v=10)
 
 > _**End-to-end, open & open. Until every end-to-end flow is open to public.**_
 
