@@ -2,7 +2,7 @@
 
 <div style="display: flex; gap: 1rem; align-items: stretch;">
   <img src="https://github-stats-iota-gray.vercel.app/api/top-langs/?username=VectorSophie&exclude_repo=github-stats&layout=compact&theme=tokyonight&langs_count=10&card_width=500&locale=en&hide=html&v=7" style="height:200px; object-fit: cover;" alt="Top Langs">
-  <img src="https://github-stats-iota-gray.vercel.app/api?username=VectorSophie&show_icons=true&layout=compact&theme=tokyonight&v=1" style="height:200px; object-fit: cover;" alt="GitHub Stats">
+  <img src="https://github-stats-iota-gray.vercel.app/api?username=VectorSophie&show_icons=true&layout=compact&theme=tokyonight&v=1" style="height:200px; object-fit: _repo=github-stats,arspaint,ideal.net&theme=tokyonight&hide=html&v=1" style="height:200px; object-fit: cover;" alt="Recently Pushed">
 </div>
 
 > _**End-to-end, open & open. Until every end-to-end flow is open to public.**_
@@ -39,7 +39,6 @@ personal projects big and small, plus team projects in orgs. I like useful softw
   <a href="https://github.com/SYNflooding/FullStack"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=SYNflooding&repo=FullStack&v=1" alt="SYN_flooding" width="200"></a>
   <a href="https://github.com/VectorSophie/indicamp"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=VectorSophie&repo=indicamp" alt="Indicamp" width="200"></a>
   <a href="https://github.com/Pommit/pommit"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=Pommit&repo=pommit" alt="Pommit" width="200"></a>
-  <a href="https://github.com/SEORY0/dLLM_Agent"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=SEORY0&repo=dLLM_Agent" alt="dLLM_Agent" width="200"></a>
   <a href="https://github.com/shannonlee-dev/hybrid-document-search"><img src="https://github-stats-iota-gray.vercel.app/api/pin/?username=shannonlee-dev&repo=hybrid-document-search" alt="hybrid-document-search" width="200"></a>
 </div>
 
