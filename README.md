@@ -48,56 +48,74 @@ personal projects big and small, plus team projects in orgs. I like useful softw
 
 ### ai
 
-- **local serving & inference** - running and evaluating models locally.
+- **local serving & inference** - running, optimizing, and evaluating models locally.
 - **applied ml & dl** - classification, recommendations, and applied models.
 - **federated learning** - experimenting with capability isolation and access to shared models.
 - **dllms** - exploring diffusion language models and comparing them with autoregressive models.
 - **model behavior & evaluation** - reproducible experiments on bias, reliability, and failure modes.
 
-### agents
+### agents & security
 
-- **agentic workflows** - tool use, multi-step execution, and coding agents.
-- **mcp, plugins & skills** - connecting agents to tools and extending their behavior.
+- **agentic workflows** - tool use, multi-step execution, and autonomous coding agents.
+- **mcp, plugins & skills** - connecting agents to tools and extending their capabilities.
 - **tool selection & trust** - studying how agents choose between legitimate, malicious, and decoy tools.
-- **privacy policy & information flow** - tracking sensitive data across tools, memory, and agent actions.
+- **privacy & information flow** - studying sensitive information disclosure across tools, memory, and agent interactions.
 - **prompt injection** - measuring attacks and defenses across languages and tool surfaces.
-- **agent security tooling** - honeypots, attack scenarios, and runtime guards for coding agents.
+- **agent security tooling** - honeypots, attack scenarios, runtime guards, and inspection systems.
+- **security benchmarking** - dataset construction, automated attack generation, and reproducible adversarial evaluation.
 
 ### dev tools
 
 - **cli & tui** - terminal-first tools and interfaces.
-- **terminal graphics library** - a shared rust crate for framebuffers, half-block and braille rendering, and diff output across my tuis.
+- **terminal graphics libraries** - reusable rendering infrastructure for framebuffers, half-blocks, braille, and differential output.
+- **shared software libraries** - extracting reusable components and abstractions across projects.
 - **git & contribution tooling** - version control, review workflows, and open-source contribution tools.
 - **agent infrastructure** - building, extending, and evaluating coding agents.
 
 ### low level
 
 - **linux installation & recovery** - boot flows, dual boot, rollback, and hardware support.
-- **test automation** - vm-based installation scenarios and system validation.
-- **custom os** - exploring practical desktop systems and lower-level software.
-- **native & cross-platform software** - building tools that run across windows, macos, and linux.
-- **desktop apps** - a gtk/.net image editor built on pinta, and a tauri desktop toy.
+- **system test automation** - vm-based installation scenarios and system validation.
+- **custom os** - exploring operating system architecture and practical desktop environments.
+- **native & cross-platform software** - building tools across windows, macos, and linux.
+- **performance engineering** - memory profiling, rendering optimization, incremental computation, and reducing runtime overhead.
 - **fuzzing** - experimenting with harness generation and execution feedback, including dllm-guided approaches.
+
+### desktop & graphics
+
+- **desktop apps** - image editors, desktop toys, and lightweight utilities.
+- **desktop integration** - system trays, cursor management, window behavior, and overlays.
+- **terminal graphics** - rendering games, video, and 3d scenes in a terminal.
+
+### games
+
+- **game development** - narrative-driven games, experimental mechanics, and interactive simulations.
+- **game ai** - self-play search engines and lightweight board game engines.
+- **game tooling** - asset extraction, animation reconstruction, and interactive previews.
 
 ### etc
 
 - **web apps & services** - applications, apis, bots, and community tools.
 - **browser extensions** - chrome extensions for youtube playlists and vocabulary games.
-- **github profile tooling** - my own github-readme-stats fork with per-repo language cards.
-- **games & simulations** - playable systems and interactive experiments.
-- **game ai** - self-play search engines for board games, small enough to run in the browser.
-- **programming languages** - designing languages and their runtimes, like one written in korean sentences.
-- **terminal graphics** - rendering games, video, and 3d scenes in a terminal.
+- **github profile tooling** - custom statistics and per-repo language cards.
+- **programming languages** - designing languages, interpreters, and runtimes
+- **literature** - fiction, short stories, experimental prose, and the occasional play.
+- **philosophy** - personal philosophical systems, essays, and theoretical frameworks.
+- **worldbuilding** - fictional cosmologies, characters, mythologies, and interconnected narratives.
+- **art & illustration** - digital drawings, character designs, pixel art, and visual experiments
 
 ## what i work with
 
-- **ai:** python, pytorch, transformers, vllm, scikit-learn, onnx runtime, krasis
-- **agents:** mcp, opencode, claude code, agent skills, playwright, codex
+- **ai:** python, pytorch, transformers, vllm, scikit-learn, onnx runtime, cuda, krasis
+- **agents & security:** mcp, opencode, claude code, codex, agent skills, playwright, adb
 - **dev tools:** rust, go, typescript, ocaml, bun, opentui, crossterm, git, github actions
-- **low level:** linux, docker, qemu, clang, asan, ubsan, wasm
-- **desktop:** c#/.net, gtk4/libadwaita, tauri, chrome extensions (mv3)
-- **web & apps:** react, next.js, svelte, three.js, fastapi, postgresql, supabase, redis, vercel
-- **research:** pytest, coverage tools, latex, jupyter
+- **low level:** c, linux, win32, posix, docker, qemu, wsl2, clang, asan, ubsan, wasm, bash, powershell
+- **desktop & graphics:** c#/.net, gtk4/libadwaita, tauri, egui, raylib
+- **games:** godot, gdscript, spine, three.js
+- **web & apps:** javascript, react, next.js, svelte, fastapi, postgresql, supabase, redis, vercel, chrome extensions (mv3)
+- **infrastructure:** ssh, tailscale, systemd
+- **research:** pytest, coverage tools, latex, jupyter, numpy, pandas, matplotlib
+- **writing & art:** google docs, google sheets, mspaint
 
 ## OSS
 
