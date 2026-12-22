@@ -61,10 +61,12 @@ personal projects big and small, plus team projects in orgs. I like useful softw
 - **tool selection & trust** - studying how agents choose between legitimate, malicious, and decoy tools.
 - **privacy policy & information flow** - tracking sensitive data across tools, memory, and agent actions.
 - **prompt injection** - measuring attacks and defenses across languages and tool surfaces.
+- **agent security tooling** - honeypots, attack scenarios, and runtime guards for coding agents.
 
 ### dev tools
 
 - **cli & tui** - terminal-first tools and interfaces.
+- **terminal graphics library** - a shared rust crate for framebuffers, half-block and braille rendering, and diff output across my tuis.
 - **git & contribution tooling** - version control, review workflows, and open-source contribution tools.
 - **agent infrastructure** - building, extending, and evaluating coding agents.
 
@@ -74,23 +76,27 @@ personal projects big and small, plus team projects in orgs. I like useful softw
 - **test automation** - vm-based installation scenarios and system validation.
 - **custom os** - exploring practical desktop systems and lower-level software.
 - **native & cross-platform software** - building tools that run across windows, macos, and linux.
+- **desktop apps** - a gtk/.net image editor built on pinta, and a tauri desktop toy.
 - **fuzzing** - experimenting with harness generation and execution feedback, including dllm-guided approaches.
 
 ### etc
 
 - **web apps & services** - applications, apis, bots, and community tools.
+- **browser extensions** - chrome extensions for youtube playlists and vocabulary games.
+- **github profile tooling** - my own github-readme-stats fork with per-repo language cards.
 - **games & simulations** - playable systems and interactive experiments.
-- **game ai** - self-play search engines for board games.
+- **game ai** - self-play search engines for board games, small enough to run in the browser.
 - **programming languages** - designing languages and their runtimes, like one written in korean sentences.
 - **terminal graphics** - rendering games, video, and 3d scenes in a terminal.
 
 ## what i work with
 
-- **ai:** python, pytorch, transformers, vllm, scikit-learn, krasis
+- **ai:** python, pytorch, transformers, vllm, scikit-learn, onnx runtime, krasis
 - **agents:** mcp, opencode, claude code, agent skills, playwright, codex
-- **dev tools:** rust, go, typescript, bun, opentui, git, github actions
+- **dev tools:** rust, go, typescript, ocaml, bun, opentui, crossterm, git, github actions
 - **low level:** linux, docker, qemu, clang, asan, ubsan, wasm
-- **web & apps:** react, next.js, three.js, fastapi, postgresql, redis
+- **desktop:** c#/.net, gtk4/libadwaita, tauri, chrome extensions (mv3)
+- **web & apps:** react, next.js, svelte, three.js, fastapi, postgresql, supabase, redis, vercel
 - **research:** pytest, coverage tools, latex, jupyter
 
 ## OSS
