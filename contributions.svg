@@ -39,13 +39,13 @@
       <g transform="translate(0, 26)">
         <svg width="16" height="16" viewBox="0 0 20 20" fill="#73daca"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg>
         <text x="20" y="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#73daca">
-          99 PRs Merged · 12 Repos
+          105 PRs Merged · 10 Repos
         </text>
       </g>
       <g transform="translate(364, 5)">
         <rect width="80" height="24" rx="12" fill="#73daca"/>
         <text x="40" y="16" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="800" fill="#1a1b26" text-anchor="middle">
-          Score: 1230
+          Score: 1250
         </text>
       </g>
     </g>
@@ -63,7 +63,322 @@
             </clipPath>
           </defs>
           <circle cx="14" cy="14" r="14" fill="#2d3348"/>
-          <image href="data:image/png;base64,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" x="0" y="0" width="28" height="28" clip-path="url(#circleView-0)"/>
+          <image href="data:image/png;base64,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" x="0" y="0" width="28" height="28" clip-path="url(#circleView-0)"/>
+        </g>
+
+        <!-- Repo Name & PR Number -->
+        <text x="50" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#c0caf5">
+          RedLios/Stonefis...
+        </text>
+        <text x="50" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#7dcfff">
+          #12
+        </text>
+
+        <!-- PR Title -->
+        <text x="50" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#9aa5ce">
+          spec 모드에서 육성 footprint...
+        </text>
+
+        <!-- Contribution Type Badge -->
+        <g transform="translate(14, 70)">
+          <rect width="65" height="18" rx="4" fill="#73daca"/>
+          <text x="32.5" y="13" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#1a1b26" text-anchor="middle">
+            Merged
+          </text>
+        </g>
+
+        <!-- Date -->
+        <g transform="translate(85, 70)">
+          <svg width="12" height="12" viewBox="0 0 20 20" fill="#73daca"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></svg>
+          <text x="16" y="10" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" fill="#565f89">
+            Dec 25, 2026
+          </text>
+        </g>
+      </g>
+    
+      <g transform="translate(235, 76)" class="card card-1">
+        <!-- Card Background -->
+        <rect width="205" height="95" rx="12" fill="#24283b"/>
+
+        <!-- Repo Icon -->
+        <g transform="translate(14, 14)">
+          <defs>
+            <clipPath id="circleView-1">
+              <circle cx="14" cy="14" r="14"/>
+            </clipPath>
+          </defs>
+          <circle cx="14" cy="14" r="14" fill="#2d3348"/>
+          <image href="data:image/png;base64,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" x="0" y="0" width="28" height="28" clip-path="url(#circleView-1)"/>
+        </g>
+
+        <!-- Repo Name & PR Number -->
+        <text x="50" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#c0caf5">
+          RedLios/Stonefis...
+        </text>
+        <text x="50" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#7dcfff">
+          #10
+        </text>
+
+        <!-- PR Title -->
+        <text x="50" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#9aa5ce">
+          full-action 레코드도 ledge...
+        </text>
+
+        <!-- Contribution Type Badge -->
+        <g transform="translate(14, 70)">
+          <rect width="65" height="18" rx="4" fill="#73daca"/>
+          <text x="32.5" y="13" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#1a1b26" text-anchor="middle">
+            Merged
+          </text>
+        </g>
+
+        <!-- Date -->
+        <g transform="translate(85, 70)">
+          <svg width="12" height="12" viewBox="0 0 20 20" fill="#73daca"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></svg>
+          <text x="16" y="10" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" fill="#565f89">
+            Dec 25, 2026
+          </text>
+        </g>
+      </g>
+    
+      <g transform="translate(18, 183)" class="card card-2">
+        <!-- Card Background -->
+        <rect width="205" height="95" rx="12" fill="#24283b"/>
+
+        <!-- Repo Icon -->
+        <g transform="translate(14, 14)">
+          <defs>
+            <clipPath id="circleView-2">
+              <circle cx="14" cy="14" r="14"/>
+            </clipPath>
+          </defs>
+          <circle cx="14" cy="14" r="14" fill="#2d3348"/>
+          <image href="data:image/png;base64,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" x="0" y="0" width="28" height="28" clip-path="url(#circleView-2)"/>
+        </g>
+
+        <!-- Repo Name & PR Number -->
+        <text x="50" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#c0caf5">
+          RedLios/Stonefis...
+        </text>
+        <text x="50" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#7dcfff">
+          #8
+        </text>
+
+        <!-- PR Title -->
+        <text x="50" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#9aa5ce">
+          sim-to-real 감사에 레코드별 재...
+        </text>
+
+        <!-- Contribution Type Badge -->
+        <g transform="translate(14, 70)">
+          <rect width="65" height="18" rx="4" fill="#73daca"/>
+          <text x="32.5" y="13" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#1a1b26" text-anchor="middle">
+            Merged
+          </text>
+        </g>
+
+        <!-- Date -->
+        <g transform="translate(85, 70)">
+          <svg width="12" height="12" viewBox="0 0 20 20" fill="#73daca"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></svg>
+          <text x="16" y="10" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" fill="#565f89">
+            Dec 25, 2026
+          </text>
+        </g>
+      </g>
+    
+      <g transform="translate(235, 183)" class="card card-3">
+        <!-- Card Background -->
+        <rect width="205" height="95" rx="12" fill="#24283b"/>
+
+        <!-- Repo Icon -->
+        <g transform="translate(14, 14)">
+          <defs>
+            <clipPath id="circleView-3">
+              <circle cx="14" cy="14" r="14"/>
+            </clipPath>
+          </defs>
+          <circle cx="14" cy="14" r="14" fill="#2d3348"/>
+          <image href="data:image/png;base64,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" x="0" y="0" width="28" height="28" clip-path="url(#circleView-3)"/>
+        </g>
+
+        <!-- Repo Name & PR Number -->
+        <text x="50" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#c0caf5">
+          RedLios/Stonefis...
+        </text>
+        <text x="50" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#7dcfff">
+          #7
+        </text>
+
+        <!-- PR Title -->
+        <text x="50" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#9aa5ce">
+          zoot-plus-store를 출처 정보...
+        </text>
+
+        <!-- Contribution Type Badge -->
+        <g transform="translate(14, 70)">
+          <rect width="65" height="18" rx="4" fill="#73daca"/>
+          <text x="32.5" y="13" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#1a1b26" text-anchor="middle">
+            Merged
+          </text>
+        </g>
+
+        <!-- Date -->
+        <g transform="translate(85, 70)">
+          <svg width="12" height="12" viewBox="0 0 20 20" fill="#73daca"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></svg>
+          <text x="16" y="10" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" fill="#565f89">
+            Dec 24, 2026
+          </text>
+        </g>
+      </g>
+    
+      <g transform="translate(18, 290)" class="card card-4">
+        <!-- Card Background -->
+        <rect width="205" height="95" rx="12" fill="#24283b"/>
+
+        <!-- Repo Icon -->
+        <g transform="translate(14, 14)">
+          <defs>
+            <clipPath id="circleView-4">
+              <circle cx="14" cy="14" r="14"/>
+            </clipPath>
+          </defs>
+          <circle cx="14" cy="14" r="14" fill="#2d3348"/>
+          <image href="data:image/png;base64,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" x="0" y="0" width="28" height="28" clip-path="url(#circleView-4)"/>
+        </g>
+
+        <!-- Repo Name & PR Number -->
+        <text x="50" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#c0caf5">
+          RedLios/Stonefis...
+        </text>
+        <text x="50" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#7dcfff">
+          #6
+        </text>
+
+        <!-- PR Title -->
+        <text x="50" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#9aa5ce">
+          copilot JSON의 elite 0 ...
+        </text>
+
+        <!-- Contribution Type Badge -->
+        <g transform="translate(14, 70)">
+          <rect width="65" height="18" rx="4" fill="#73daca"/>
+          <text x="32.5" y="13" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#1a1b26" text-anchor="middle">
+            Merged
+          </text>
+        </g>
+
+        <!-- Date -->
+        <g transform="translate(85, 70)">
+          <svg width="12" height="12" viewBox="0 0 20 20" fill="#73daca"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></svg>
+          <text x="16" y="10" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" fill="#565f89">
+            Dec 24, 2026
+          </text>
+        </g>
+      </g>
+    
+      <g transform="translate(235, 290)" class="card card-5">
+        <!-- Card Background -->
+        <rect width="205" height="95" rx="12" fill="#24283b"/>
+
+        <!-- Repo Icon -->
+        <g transform="translate(14, 14)">
+          <defs>
+            <clipPath id="circleView-5">
+              <circle cx="14" cy="14" r="14"/>
+            </clipPath>
+          </defs>
+          <circle cx="14" cy="14" r="14" fill="#2d3348"/>
+          <image href="data:image/png;base64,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" x="0" y="0" width="28" height="28" clip-path="url(#circleView-5)"/>
+        </g>
+
+        <!-- Repo Name & PR Number -->
+        <text x="50" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#c0caf5">
+          RedLios/Stonefis...
+        </text>
+        <text x="50" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#7dcfff">
+          #5
+        </text>
+
+        <!-- PR Title -->
+        <text x="50" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#9aa5ce">
+          코드북 테스트가 커밋된 아티팩트를 덮어쓰...
+        </text>
+
+        <!-- Contribution Type Badge -->
+        <g transform="translate(14, 70)">
+          <rect width="65" height="18" rx="4" fill="#73daca"/>
+          <text x="32.5" y="13" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#1a1b26" text-anchor="middle">
+            Merged
+          </text>
+        </g>
+
+        <!-- Date -->
+        <g transform="translate(85, 70)">
+          <svg width="12" height="12" viewBox="0 0 20 20" fill="#73daca"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></svg>
+          <text x="16" y="10" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" fill="#565f89">
+            Dec 24, 2026
+          </text>
+        </g>
+      </g>
+    
+      <g transform="translate(18, 397)" class="card card-6">
+        <!-- Card Background -->
+        <rect width="205" height="95" rx="12" fill="#24283b"/>
+
+        <!-- Repo Icon -->
+        <g transform="translate(14, 14)">
+          <defs>
+            <clipPath id="circleView-6">
+              <circle cx="14" cy="14" r="14"/>
+            </clipPath>
+          </defs>
+          <circle cx="14" cy="14" r="14" fill="#2d3348"/>
+          <image href="data:image/png;base64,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" x="0" y="0" width="28" height="28" clip-path="url(#circleView-6)"/>
+        </g>
+
+        <!-- Repo Name & PR Number -->
+        <text x="50" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#c0caf5">
+          RedLios/Stonefis...
+        </text>
+        <text x="50" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#7dcfff">
+          #1
+        </text>
+
+        <!-- PR Title -->
+        <text x="50" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#9aa5ce">
+          기반 작업: 헤드리스 코어, 테스트 정리...
+        </text>
+
+        <!-- Contribution Type Badge -->
+        <g transform="translate(14, 70)">
+          <rect width="65" height="18" rx="4" fill="#73daca"/>
+          <text x="32.5" y="13" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#1a1b26" text-anchor="middle">
+            Merged
+          </text>
+        </g>
+
+        <!-- Date -->
+        <g transform="translate(85, 70)">
+          <svg width="12" height="12" viewBox="0 0 20 20" fill="#73daca"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></svg>
+          <text x="16" y="10" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" fill="#565f89">
+            Dec 7, 2026
+          </text>
+        </g>
+      </g>
+    
+      <g transform="translate(235, 397)" class="card card-7">
+        <!-- Card Background -->
+        <rect width="205" height="95" rx="12" fill="#24283b"/>
+
+        <!-- Repo Icon -->
+        <g transform="translate(14, 14)">
+          <defs>
+            <clipPath id="circleView-7">
+              <circle cx="14" cy="14" r="14"/>
+            </clipPath>
+          </defs>
+          <circle cx="14" cy="14" r="14" fill="#2d3348"/>
+          <image href="data:image/png;base64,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" x="0" y="0" width="28" height="28" clip-path="url(#circleView-7)"/>
         </g>
 
         <!-- Repo Name & PR Number -->
@@ -96,19 +411,19 @@
         </g>
       </g>
     
-      <g transform="translate(235, 76)" class="card card-1">
+      <g transform="translate(18, 504)" class="card card-8">
         <!-- Card Background -->
         <rect width="205" height="95" rx="12" fill="#24283b"/>
 
         <!-- Repo Icon -->
         <g transform="translate(14, 14)">
           <defs>
-            <clipPath id="circleView-1">
+            <clipPath id="circleView-8">
               <circle cx="14" cy="14" r="14"/>
             </clipPath>
           </defs>
           <circle cx="14" cy="14" r="14" fill="#2d3348"/>
-          <image href="data:image/png;base64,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" x="0" y="0" width="28" height="28" clip-path="url(#circleView-1)"/>
+          <image href="data:image/png;base64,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" x="0" y="0" width="28" height="28" clip-path="url(#circleView-8)"/>
         </g>
 
         <!-- Repo Name & PR Number -->
@@ -141,19 +456,19 @@
         </g>
       </g>
     
-      <g transform="translate(18, 183)" class="card card-2">
+      <g transform="translate(235, 504)" class="card card-9">
         <!-- Card Background -->
         <rect width="205" height="95" rx="12" fill="#24283b"/>
 
         <!-- Repo Icon -->
         <g transform="translate(14, 14)">
           <defs>
-            <clipPath id="circleView-2">
+            <clipPath id="circleView-9">
               <circle cx="14" cy="14" r="14"/>
             </clipPath>
           </defs>
           <circle cx="14" cy="14" r="14" fill="#2d3348"/>
-          <image href="data:image/png;base64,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" x="0" y="0" width="28" height="28" clip-path="url(#circleView-2)"/>
+          <image href="data:image/png;base64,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" x="0" y="0" width="28" height="28" clip-path="url(#circleView-9)"/>
         </g>
 
         <!-- Repo Name & PR Number -->
@@ -182,321 +497,6 @@
           <svg width="12" height="12" viewBox="0 0 20 20" fill="#73daca"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></svg>
           <text x="16" y="10" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" fill="#565f89">
             Sep 6, 2026
-          </text>
-        </g>
-      </g>
-    
-      <g transform="translate(235, 183)" class="card card-3">
-        <!-- Card Background -->
-        <rect width="205" height="95" rx="12" fill="#24283b"/>
-
-        <!-- Repo Icon -->
-        <g transform="translate(14, 14)">
-          <defs>
-            <clipPath id="circleView-3">
-              <circle cx="14" cy="14" r="14"/>
-            </clipPath>
-          </defs>
-          <circle cx="14" cy="14" r="14" fill="#2d3348"/>
-          <image href="data:image/png;base64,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" x="0" y="0" width="28" height="28" clip-path="url(#circleView-3)"/>
-        </g>
-
-        <!-- Repo Name & PR Number -->
-        <text x="50" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#c0caf5">
-          ekimiateam/liber...
-        </text>
-        <text x="50" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#7dcfff">
-          #17
-        </text>
-
-        <!-- PR Title -->
-        <text x="50" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#9aa5ce">
-          Add Korean (ko) locale...
-        </text>
-
-        <!-- Contribution Type Badge -->
-        <g transform="translate(14, 70)">
-          <rect width="65" height="18" rx="4" fill="#73daca"/>
-          <text x="32.5" y="13" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#1a1b26" text-anchor="middle">
-            Merged
-          </text>
-        </g>
-
-        <!-- Date -->
-        <g transform="translate(85, 70)">
-          <svg width="12" height="12" viewBox="0 0 20 20" fill="#73daca"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></svg>
-          <text x="16" y="10" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" fill="#565f89">
-            Aug 25, 2026
-          </text>
-        </g>
-      </g>
-    
-      <g transform="translate(18, 290)" class="card card-4">
-        <!-- Card Background -->
-        <rect width="205" height="95" rx="12" fill="#24283b"/>
-
-        <!-- Repo Icon -->
-        <g transform="translate(14, 14)">
-          <defs>
-            <clipPath id="circleView-4">
-              <circle cx="14" cy="14" r="14"/>
-            </clipPath>
-          </defs>
-          <circle cx="14" cy="14" r="14" fill="#2d3348"/>
-          <image href="data:image/png;base64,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" x="0" y="0" width="28" height="28" clip-path="url(#circleView-4)"/>
-        </g>
-
-        <!-- Repo Name & PR Number -->
-        <text x="50" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#c0caf5">
-          ekimiateam/liber...
-        </text>
-        <text x="50" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#7dcfff">
-          #16
-        </text>
-
-        <!-- PR Title -->
-        <text x="50" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#9aa5ce">
-          Name the detected disk...
-        </text>
-
-        <!-- Contribution Type Badge -->
-        <g transform="translate(14, 70)">
-          <rect width="65" height="18" rx="4" fill="#73daca"/>
-          <text x="32.5" y="13" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#1a1b26" text-anchor="middle">
-            Merged
-          </text>
-        </g>
-
-        <!-- Date -->
-        <g transform="translate(85, 70)">
-          <svg width="12" height="12" viewBox="0 0 20 20" fill="#73daca"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></svg>
-          <text x="16" y="10" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" fill="#565f89">
-            Aug 23, 2026
-          </text>
-        </g>
-      </g>
-    
-      <g transform="translate(235, 290)" class="card card-5">
-        <!-- Card Background -->
-        <rect width="205" height="95" rx="12" fill="#24283b"/>
-
-        <!-- Repo Icon -->
-        <g transform="translate(14, 14)">
-          <defs>
-            <clipPath id="circleView-5">
-              <circle cx="14" cy="14" r="14"/>
-            </clipPath>
-          </defs>
-          <circle cx="14" cy="14" r="14" fill="#2d3348"/>
-          <image href="data:image/png;base64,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" x="0" y="0" width="28" height="28" clip-path="url(#circleView-5)"/>
-        </g>
-
-        <!-- Repo Name & PR Number -->
-        <text x="50" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#c0caf5">
-          ekimiateam/liber...
-        </text>
-        <text x="50" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#7dcfff">
-          #14
-        </text>
-
-        <!-- PR Title -->
-        <text x="50" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#9aa5ce">
-          Code cleanup: Python, ...
-        </text>
-
-        <!-- Contribution Type Badge -->
-        <g transform="translate(14, 70)">
-          <rect width="65" height="18" rx="4" fill="#73daca"/>
-          <text x="32.5" y="13" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#1a1b26" text-anchor="middle">
-            Merged
-          </text>
-        </g>
-
-        <!-- Date -->
-        <g transform="translate(85, 70)">
-          <svg width="12" height="12" viewBox="0 0 20 20" fill="#73daca"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></svg>
-          <text x="16" y="10" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" fill="#565f89">
-            Aug 23, 2026
-          </text>
-        </g>
-      </g>
-    
-      <g transform="translate(18, 397)" class="card card-6">
-        <!-- Card Background -->
-        <rect width="205" height="95" rx="12" fill="#24283b"/>
-
-        <!-- Repo Icon -->
-        <g transform="translate(14, 14)">
-          <defs>
-            <clipPath id="circleView-6">
-              <circle cx="14" cy="14" r="14"/>
-            </clipPath>
-          </defs>
-          <circle cx="14" cy="14" r="14" fill="#2d3348"/>
-          <image href="data:image/png;base64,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" x="0" y="0" width="28" height="28" clip-path="url(#circleView-6)"/>
-        </g>
-
-        <!-- Repo Name & PR Number -->
-        <text x="50" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#c0caf5">
-          ekimiateam/liber...
-        </text>
-        <text x="50" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#7dcfff">
-          #12
-        </text>
-
-        <!-- PR Title -->
-        <text x="50" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#9aa5ce">
-          Close contributor-hygi...
-        </text>
-
-        <!-- Contribution Type Badge -->
-        <g transform="translate(14, 70)">
-          <rect width="65" height="18" rx="4" fill="#73daca"/>
-          <text x="32.5" y="13" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#1a1b26" text-anchor="middle">
-            Merged
-          </text>
-        </g>
-
-        <!-- Date -->
-        <g transform="translate(85, 70)">
-          <svg width="12" height="12" viewBox="0 0 20 20" fill="#73daca"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></svg>
-          <text x="16" y="10" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" fill="#565f89">
-            Aug 19, 2026
-          </text>
-        </g>
-      </g>
-    
-      <g transform="translate(235, 397)" class="card card-7">
-        <!-- Card Background -->
-        <rect width="205" height="95" rx="12" fill="#24283b"/>
-
-        <!-- Repo Icon -->
-        <g transform="translate(14, 14)">
-          <defs>
-            <clipPath id="circleView-7">
-              <circle cx="14" cy="14" r="14"/>
-            </clipPath>
-          </defs>
-          <circle cx="14" cy="14" r="14" fill="#2d3348"/>
-          <image href="data:image/png;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIACgAKAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APYDxWR4n1ifQ/Dl3qNra/aZ4goji55LMFHTnv0Fa7cCuN+ImqCy8PraAAtePtyewXByPfOKJO0biSuzQ8G69qeu6e0mq2CWs6hW+QMAQ2eNrcgjH6iumrgfhlqF9e2t7HclHihKhZD/AKxic8E+grvqVNtx1CSSegoooApasRC9eX/FCfOpafAckJEz49ycf+y16g/WvH/iCz3Pi8wIcsqRxp7E8/8As1Z1PhKjua3wt1ALeXunE/fjWYc9wcH+Yr0+vMPDXh658N+L7D7RNHJ9qjkXKAjkDJH6ivTqKewT3Fpc0lGa0JIZGANeHfFDVV/4Svy7VERo41DyrkFnH9QMD8K9sk/rXz58Q/8Akbrj/rq386ifwgFl4r1qPVrC+e8E15HII0Nzlo1Q8c455598CvoqNyI18wqXwNxUYBPfFfLUf+ui/wCusX82r6g7D6UoAThwaXcKhWn1oB//2Q==" x="0" y="0" width="28" height="28" clip-path="url(#circleView-7)"/>
-        </g>
-
-        <!-- Repo Name & PR Number -->
-        <text x="50" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#c0caf5">
-          dhtmddn00/chess-...
-        </text>
-        <text x="50" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#7dcfff">
-          #1
-        </text>
-
-        <!-- PR Title -->
-        <text x="50" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#9aa5ce">
-          fix: SSL 검증 활성화, healt...
-        </text>
-
-        <!-- Contribution Type Badge -->
-        <g transform="translate(14, 70)">
-          <rect width="65" height="18" rx="4" fill="#73daca"/>
-          <text x="32.5" y="13" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#1a1b26" text-anchor="middle">
-            Merged
-          </text>
-        </g>
-
-        <!-- Date -->
-        <g transform="translate(85, 70)">
-          <svg width="12" height="12" viewBox="0 0 20 20" fill="#73daca"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></svg>
-          <text x="16" y="10" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" fill="#565f89">
-            May 17, 2026
-          </text>
-        </g>
-      </g>
-    
-      <g transform="translate(18, 504)" class="card card-8">
-        <!-- Card Background -->
-        <rect width="205" height="95" rx="12" fill="#24283b"/>
-
-        <!-- Repo Icon -->
-        <g transform="translate(14, 14)">
-          <defs>
-            <clipPath id="circleView-8">
-              <circle cx="14" cy="14" r="14"/>
-            </clipPath>
-          </defs>
-          <circle cx="14" cy="14" r="14" fill="#2d3348"/>
-          <image href="data:image/png;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIACgAKAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APYDxWR4n1ifQ/Dl3qNra/aZ4goji55LMFHTnv0Fa7cCuN+ImqCy8PraAAtePtyewXByPfOKJO0biSuzQ8G69qeu6e0mq2CWs6hW+QMAQ2eNrcgjH6iumrgfhlqF9e2t7HclHihKhZD/AKxic8E+grvqVNtx1CSSegoooApasRC9eX/FCfOpafAckJEz49ycf+y16g/WvH/iCz3Pi8wIcsqRxp7E8/8As1Z1PhKjua3wt1ALeXunE/fjWYc9wcH+Yr0+vMPDXh658N+L7D7RNHJ9qjkXKAjkDJH6ivTqKewT3Fpc0lGa0JIZGANeHfFDVV/4Svy7VERo41DyrkFnH9QMD8K9sk/rXz58Q/8Akbrj/rq386ifwgFl4r1qPVrC+e8E15HII0Nzlo1Q8c455598CvoqNyI18wqXwNxUYBPfFfLUf+ui/wCusX82r6g7D6UoAThwaXcKhWn1oB//2Q==" x="0" y="0" width="28" height="28" clip-path="url(#circleView-8)"/>
-        </g>
-
-        <!-- Repo Name & PR Number -->
-        <text x="50" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#c0caf5">
-          dhtmddn00/chess-...
-        </text>
-        <text x="50" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#7dcfff">
-          #12
-        </text>
-
-        <!-- PR Title -->
-        <text x="50" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#9aa5ce">
-          fix(ci): flyctl 버전 고정,...
-        </text>
-
-        <!-- Contribution Type Badge -->
-        <g transform="translate(14, 70)">
-          <rect width="65" height="18" rx="4" fill="#73daca"/>
-          <text x="32.5" y="13" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#1a1b26" text-anchor="middle">
-            Merged
-          </text>
-        </g>
-
-        <!-- Date -->
-        <g transform="translate(85, 70)">
-          <svg width="12" height="12" viewBox="0 0 20 20" fill="#73daca"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></svg>
-          <text x="16" y="10" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" fill="#565f89">
-            May 17, 2026
-          </text>
-        </g>
-      </g>
-    
-      <g transform="translate(235, 504)" class="card card-9">
-        <!-- Card Background -->
-        <rect width="205" height="95" rx="12" fill="#24283b"/>
-
-        <!-- Repo Icon -->
-        <g transform="translate(14, 14)">
-          <defs>
-            <clipPath id="circleView-9">
-              <circle cx="14" cy="14" r="14"/>
-            </clipPath>
-          </defs>
-          <circle cx="14" cy="14" r="14" fill="#2d3348"/>
-          <image href="data:image/png;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIACgAKAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APYDxWR4n1ifQ/Dl3qNra/aZ4goji55LMFHTnv0Fa7cCuN+ImqCy8PraAAtePtyewXByPfOKJO0biSuzQ8G69qeu6e0mq2CWs6hW+QMAQ2eNrcgjH6iumrgfhlqF9e2t7HclHihKhZD/AKxic8E+grvqVNtx1CSSegoooApasRC9eX/FCfOpafAckJEz49ycf+y16g/WvH/iCz3Pi8wIcsqRxp7E8/8As1Z1PhKjua3wt1ALeXunE/fjWYc9wcH+Yr0+vMPDXh658N+L7D7RNHJ9qjkXKAjkDJH6ivTqKewT3Fpc0lGa0JIZGANeHfFDVV/4Svy7VERo41DyrkFnH9QMD8K9sk/rXz58Q/8Akbrj/rq386ifwgFl4r1qPVrC+e8E15HII0Nzlo1Q8c455598CvoqNyI18wqXwNxUYBPfFfLUf+ui/wCusX82r6g7D6UoAThwaXcKhWn1oB//2Q==" x="0" y="0" width="28" height="28" clip-path="url(#circleView-9)"/>
-        </g>
-
-        <!-- Repo Name & PR Number -->
-        <text x="50" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#c0caf5">
-          dhtmddn00/chess-...
-        </text>
-        <text x="50" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#7dcfff">
-          #13
-        </text>
-
-        <!-- PR Title -->
-        <text x="50" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#9aa5ce">
-          chore: 미사용 의존성·데드 코드 제...
-        </text>
-
-        <!-- Contribution Type Badge -->
-        <g transform="translate(14, 70)">
-          <rect width="65" height="18" rx="4" fill="#73daca"/>
-          <text x="32.5" y="13" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#1a1b26" text-anchor="middle">
-            Merged
-          </text>
-        </g>
-
-        <!-- Date -->
-        <g transform="translate(85, 70)">
-          <svg width="12" height="12" viewBox="0 0 20 20" fill="#73daca"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></svg>
-          <text x="16" y="10" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" fill="#565f89">
-            May 17, 2026
           </text>
         </g>
       </g>
