@@ -76,7 +76,7 @@
 
         <!-- PR Title -->
         <text x="50" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#9aa5ce">
-          코드북 테스트가 커밋된 ���티팩트를 덮...
+          코드북 테스트가 커밋된 아티팩트를 덮어쓰...
         </text>
 
         <!-- Contribution Type Badge -->
